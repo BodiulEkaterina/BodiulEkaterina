@@ -1,16 +1,70 @@
-## Hi there 👋
+# Привет, я Екатерина 👋
 
-<!--
-**BodiulEkaterina/BodiulEkaterina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Developer | Python & C# | Web Development 
 
-Here are some ideas to get you started:
+💻 Пишу на Python и C#, делаю веб-приложения и консольные инструменты
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Интересуюсь бэкендом, автоматизацией, базами данных и чистой архитектурой
+
+🌍 Открыт к junior-позициям, стажировкам и фриланс-проектам | Россия / удалённо
+
+---
+
+## 💡 Обо мне
+
+🎓 Закончила колледж по специальности 09.02.07 «Информационные системы и программирование» (программист)
+
+🐍 Пишу на Python: Flask/FastAPI, SQLite, CLI-утилиты, работа с API
+
+⚙️ Изучала C#: ООП, консольные приложения, базовые алгоритмы и структуры данных
+
+🌐 Делаю фронтенд: HTML, CSS, JavaScript (fetch, DOM, Canvas)
+
+🗄 Работаю с базами данных: SQLite, базовый SQL (SELECT, JOIN, CRUD)
+
+🔧 Использую Git, GitHub, Postman, VS Code
+
+🧠 Интересуюсь автоматизацией, чистым кодом и надёжными системами
+
+---
+
+## 🛠 Tech Stack
+
+**Языки:** Python, C#, JavaScript, SQL
+
+**Бэкенд:** Flask / FastAPI (или Node.js + Express)
+
+**Фронтенд:** HTML, CSS, JavaScript (fetch, DOM, Canvas)
+
+**БД:** SQLite, PostgreSQL (базово)
+
+**Инструменты:** Git, GitHub, Postman, VS Code
+
+**Прочее:** REST API, JSON, argparse, работа с файлами
+
+---
+
+## 📌 Проекты
+
+| Проект | Описание | Стек | Демо | Код |
+|---|---|---|---|---|
+| 🧠 Трекер привычек | Веб-приложение с авторизацией и CRUD | Flask + SQLite + JS | [demo](#) | [repo](#) |
+| ✅ Менеджер задач | CRUD с фильтрацией и экспортом в CSV | Python + JSON | — | [repo](#) |
+| 🌦 Погодный дашборд | Вызов OpenWeather API, графики | JS + fetch | [demo](#) | [repo](#) |
+| 💾 Бэкап-скрипт | CLI-утилита для резервного копирования | Python stdlib | — | [repo](#) |
+| 🎮 Мини-игра | Интерактивная игра на Canvas | JS | [demo](#) | [repo](#) |
+
+---
+
+## ⚡ Сейчас
+
+Строю AI-powered и веб-проекты, изучаю облачные технологии и DevOps, пишу код на Python и C#.
+
+Открыта к remote-ролям, стажировкам, research-возможностям и фриланс-проектам.
+
+---
+
+## 📫 Связаться со мной
+
+- Email: bodiul1979@gmail.com
+- Telegram: @bakushima69
