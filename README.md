@@ -6,7 +6,7 @@ Junior Developer | Python & C# | Web Development
 
 🚀 Интересуюсь бэкендом, автоматизацией, базами данных и чистой архитектурой
 
-🌍 Открыт к junior-позициям, стажировкам и фриланс-проектам | Россия / удалённо
+🌍 Открыта к junior-позициям, стажировкам и фриланс-проектам | Россия / удалённо
 
 ---
 
@@ -32,7 +32,7 @@ Junior Developer | Python & C# | Web Development
 
 **Языки:** Python, C#, JavaScript, SQL
 
-**Бэкенд:** Flask / FastAPI (или Node.js + Express)
+**Бэкенд:** Flask / FastAPI 
 
 **Фронтенд:** HTML, CSS, JavaScript (fetch, DOM, Canvas)
 
@@ -58,9 +58,9 @@ Junior Developer | Python & C# | Web Development
 
 ## ⚡ Сейчас
 
-Строю AI-powered и веб-проекты, изучаю облачные технологии и DevOps, пишу код на Python и C#.
+Делаю 5 учебных проектов: веб-приложение с авторизацией, CLI-утилиты, дашборд с API и мини-игру. Изучаю Flask, SQLite и деплой на Render/GitHub Pages.
 
-Открыта к remote-ролям, стажировкам, research-возможностям и фриланс-проектам.
+Открыта к junior-позициям, стажировкам и фриланс-проектам.
 
 ---
 
