@@ -48,11 +48,11 @@ Junior Developer | Python & C# | Web Development
 
 | Проект | Описание | Стек | Демо | Код |
 |---|---|---|---|---|
-| 🧠 Трекер привычек | Веб-приложение с авторизацией и CRUD | Flask + SQLite + JS | [demo](#) | [repo](#) |
-| ✅ Менеджер задач | CRUD с фильтрацией и экспортом в CSV | Python + JSON | — | [repo](#) |
-| 🌦 Погодный дашборд | Вызов OpenWeather API, графики | JS + fetch | [demo](#) | [repo](#) |
-| 💾 Бэкап-скрипт | CLI-утилита для резервного копирования | Python stdlib | — | [repo](#) |
-| 🎮 Мини-игра | Интерактивная игра на Canvas | JS | [demo](#) | [repo](#) |
+| 🧠 Трекер привычек | Веб-приложение с авторизацией и CRUD | Flask + SQLite + JS | [demo](#) | [repo](https://github.com/BodiulEkaterina/habit-tracker) |
+| ✅ Менеджер задач | CRUD с фильтрацией и экспортом в CSV | Python + JSON | — | [repo](https://github.com/BodiulEkaterina/task-manager-cli) |
+| 🌦 Погодный дашборд | Вызов OpenWeather API, графики | JS + fetch | [demo](#) | [repo](https://github.com/BodiulEkaterina/weather-dashboard) |
+| 💾 Бэкап-скрипт | CLI-утилита для резервного копирования | Python stdlib | — | [repo](https://github.com/BodiulEkaterina/backup-cli) |
+| 🎮 Мини-игра | Интерактивная игра на Canvas | JS | [demo](#) | [repo](https://github.com/BodiulEkaterina/canvas-mini-game) |
 
 ---
 
