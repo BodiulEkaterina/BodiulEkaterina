@@ -48,7 +48,7 @@ Junior Developer | Python & C# | Web Development
 
 | Проект | Описание | Стек | Демо | Код |
 |---|---|---|---|---|
-| 🧠 Трекер привычек | Веб-приложение с авторизацией и CRUD | Flask + SQLite + JS | [demo](#) | [repo](https://github.com/BodiulEkaterina/habit-tracker) |
+| 🧠 Трекер привычек | Веб-приложение с авторизацией и CRUD | Flask + SQLite + JS | [demo](https://github.com/BodiulEkaterina/habit-tracker/blob/main/screenshots/demo.gif) | [repo](https://github.com/BodiulEkaterina/habit-tracker) |
 | ✅ Менеджер задач | CRUD с фильтрацией и экспортом в CSV | Python + JSON | — | [repo](https://github.com/BodiulEkaterina/task-manager-cli) |
 | 🌦 Погодный дашборд | Вызов OpenWeather API, графики | JS + fetch | [demo](#) | [repo](https://github.com/BodiulEkaterina/weather-dashboard) |
 | 💾 Бэкап-скрипт | CLI-утилита для резервного копирования | Python stdlib | — | [repo](https://github.com/BodiulEkaterina/backup-cli) |
